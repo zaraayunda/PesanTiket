@@ -1,0 +1,515 @@
+INFO - 2025-01-15 05:11:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:11:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:11:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:11:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:11:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:11:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:40:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:40:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:40:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:40:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-15 05:40:32 --> mysqli_sql_exception: Unknown column 'pesanidpelanggan' in 'where clause' in D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `tiket`....', 0)
+#1 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`....')
+#2 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`....')
+#3 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`....', Array, false)
+#4 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+#6 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+#7 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+#8 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\rewrite.php(44): require_once('D:\\ZaraAyunda\\S...')
+#13 {main}
+CRITICAL - 2025-01-15 05:40:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pesanidpelanggan' in 'where clause'
+[Method: GET, Route: tiket/riwayatpesanan]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = :pesanidpelanggan:', [...], false)
+ 2 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-15 05:40:32 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pesanidpelanggan' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = :pesanidpelanggan:', [...], false)
+ 4 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-15 05:40:32 --> [Caused by] mysqli_sql_exception: Unknown column 'pesanidpelanggan' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = :pesanidpelanggan:', [...], false)
+ 5 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+INFO - 2025-01-15 05:41:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-15 05:41:34 --> mysqli_sql_exception: Unknown column 'pesanidpelanggan' in 'where clause' in D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `tiket`....', 0)
+#1 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`....')
+#2 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`....')
+#3 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`....', Array, false)
+#4 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+#6 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+#7 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+#8 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\rewrite.php(44): require_once('D:\\ZaraAyunda\\S...')
+#13 {main}
+CRITICAL - 2025-01-15 05:41:34 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pesanidpelanggan' in 'where clause'
+[Method: GET, Route: tiket/riwayatpesanan]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = :pesanidpelanggan:', [...], false)
+ 2 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-15 05:41:34 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pesanidpelanggan' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = :pesanidpelanggan:', [...], false)
+ 4 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-15 05:41:34 --> [Caused by] mysqli_sql_exception: Unknown column 'pesanidpelanggan' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = :pesanidpelanggan:', [...], false)
+ 5 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+INFO - 2025-01-15 05:42:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:42:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:42:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-15 05:42:54 --> mysqli_sql_exception: Unknown column 'pesanidpelanggan' in 'where clause' in D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `tiket`....', 0)
+#1 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`....')
+#2 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`....')
+#3 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`....', Array, false)
+#4 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+#6 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+#7 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+#8 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\rewrite.php(44): require_once('D:\\ZaraAyunda\\S...')
+#13 {main}
+CRITICAL - 2025-01-15 05:42:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pesanidpelanggan' in 'where clause'
+[Method: GET, Route: tiket/riwayatpesanan]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = :pesanidpelanggan:', [...], false)
+ 2 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-15 05:42:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pesanidpelanggan' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = :pesanidpelanggan:', [...], false)
+ 4 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-15 05:42:54 --> [Caused by] mysqli_sql_exception: Unknown column 'pesanidpelanggan' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = \'USR0002\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `pesanidpelanggan` = :pesanidpelanggan:', [...], false)
+ 5 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+INFO - 2025-01-15 05:43:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:43:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:43:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-15 05:43:30 --> mysqli_sql_exception: Unknown column 'tiketidpelanggan' in 'where clause' in D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `tiket`....', 0)
+#1 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`....')
+#2 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`....')
+#3 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`....', Array, false)
+#4 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+#6 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+#7 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+#8 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\rewrite.php(44): require_once('D:\\ZaraAyunda\\S...')
+#13 {main}
+CRITICAL - 2025-01-15 05:43:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tiketidpelanggan' in 'where clause'
+[Method: GET, Route: tiket/riwayatpesanan]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `tiketidpelanggan` = :tiketidpelanggan:', [...], false)
+ 2 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-15 05:43:30 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tiketidpelanggan' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `tiketidpelanggan` = \'USR0002\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `tiketidpelanggan` = \'USR0002\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `tiketidpelanggan` = :tiketidpelanggan:', [...], false)
+ 4 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-15 05:43:30 --> [Caused by] mysqli_sql_exception: Unknown column 'tiketidpelanggan' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `tiketidpelanggan` = \'USR0002\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `tiketidpelanggan` = \'USR0002\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `tiketidpelanggan` = \'USR0002\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `tiket`.*, `pengguna`.*, `jadwal`.*
+FROM `tiket`
+JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`
+WHERE `tiketidpelanggan` = :tiketidpelanggan:', [...], false)
+ 5 APPPATH\Models\ModelTiket.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Tiket.php(27): App\Models\ModelTiket->getRiwayat('USR0002')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tiket->riwayatpesanan()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tiket))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+INFO - 2025-01-15 05:43:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:43:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:43:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:43:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:43:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:43:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:44:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:44:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 05:44:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 06:31:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 06:31:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 06:31:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 06:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 06:33:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 06:33:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 06:49:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 06:49:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 07:45:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 07:45:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 07:45:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 07:47:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 07:58:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:03:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:05:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:06:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:07:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:07:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:11:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:12:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:13:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:16:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:18:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:18:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:19:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:19:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:20:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:21:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:22:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:22:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:24:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:25:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:26:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:30:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:40:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:40:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:40:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:44:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:45:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:47:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:47:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:48:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:48:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:50:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:50:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:51:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:51:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:51:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:51:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:51:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:51:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:52:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:52:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:53:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 08:53:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:15:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:15:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:17:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:17:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:17:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:17:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:17:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:17:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:17:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:18:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:18:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:23:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:23:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:23:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:23:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:23:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:23:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:23:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:23:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 10:23:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:17:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:17:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:18:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:19:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:19:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-01-15 11:19:36 --> Error: Object of class App\Models\ModelUser could not be converted to string
+[Method: POST, Route: login/cekuserAjax]
+in APPPATH\Controllers\Login.php on line 117.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->cekuserAjax()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+INFO - 2025-01-15 11:25:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-01-15 11:26:13 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: POST, Route: login/save]
+in SYSTEMPATH\Database\BaseConnection.php on line 927.
+ 1 SYSTEMPATH\Model.php(716): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(922): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Login.php(27): CodeIgniter\Model->__call('where', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->save()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+INFO - 2025-01-15 11:34:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:34:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:34:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:34:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:34:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:34:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:34:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:34:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:34:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:35:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:35:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:35:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:35:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:35:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:35:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:36:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:36:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:36:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:39:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:39:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:39:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:39:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:39:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:40:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-15 11:40:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

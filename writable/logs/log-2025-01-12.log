@@ -1,0 +1,394 @@
+ERROR - 2025-01-12 14:55:37 --> mysqli_sql_exception: Table 'dbtugasakhir2210005.pengguna' doesn't exist in D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT MAX(SUBS...', 0)
+#1 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT MAX(SUBS...')
+#2 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT MAX(SUBS...')
+#3 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Models\ModelUser.php(40): CodeIgniter\Database\BaseConnection->query('SELECT MAX(SUBS...')
+#4 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Controllers\Login.php(15): App\Models\ModelUser->generateId()
+#5 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(933): App\Controllers\Login->registrasi()
+#6 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#7 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#9 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\rewrite.php(44): require_once('D:\\ZaraAyunda\\S...')
+#12 {main}
+CRITICAL - 2025-01-12 14:55:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'dbtugasakhir2210005.pengguna' doesn't exist
+[Method: GET, Route: login/registrasi]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 APPPATH\Models\ModelUser.php(40): CodeIgniter\Database\BaseConnection->query('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 2 APPPATH\Controllers\Login.php(15): App\Models\ModelUser->generateId()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->registrasi()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-12 14:55:37 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'dbtugasakhir2210005.pengguna' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 3 APPPATH\Models\ModelUser.php(40): CodeIgniter\Database\BaseConnection->query('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 4 APPPATH\Controllers\Login.php(15): App\Models\ModelUser->generateId()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->registrasi()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-12 14:55:37 --> [Caused by] mysqli_sql_exception: Table 'dbtugasakhir2210005.pengguna' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 4 APPPATH\Models\ModelUser.php(40): CodeIgniter\Database\BaseConnection->query('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 5 APPPATH\Controllers\Login.php(15): App\Models\ModelUser->generateId()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->registrasi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+ERROR - 2025-01-12 14:55:55 --> mysqli_sql_exception: Table 'dbtugasakhir2210005.pengguna' doesn't exist in D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT MAX(SUBS...', 0)
+#1 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT MAX(SUBS...')
+#2 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT MAX(SUBS...')
+#3 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Models\ModelUser.php(40): CodeIgniter\Database\BaseConnection->query('SELECT MAX(SUBS...')
+#4 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Controllers\Login.php(15): App\Models\ModelUser->generateId()
+#5 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(933): App\Controllers\Login->registrasi()
+#6 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#7 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#9 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\rewrite.php(44): require_once('D:\\ZaraAyunda\\S...')
+#12 {main}
+CRITICAL - 2025-01-12 14:55:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'dbtugasakhir2210005.pengguna' doesn't exist
+[Method: GET, Route: login/registrasi]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 APPPATH\Models\ModelUser.php(40): CodeIgniter\Database\BaseConnection->query('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 2 APPPATH\Controllers\Login.php(15): App\Models\ModelUser->generateId()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->registrasi()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-12 14:55:55 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'dbtugasakhir2210005.pengguna' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 3 APPPATH\Models\ModelUser.php(40): CodeIgniter\Database\BaseConnection->query('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 4 APPPATH\Controllers\Login.php(15): App\Models\ModelUser->generateId()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->registrasi()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-12 14:55:55 --> [Caused by] mysqli_sql_exception: Table 'dbtugasakhir2210005.pengguna' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 4 APPPATH\Models\ModelUser.php(40): CodeIgniter\Database\BaseConnection->query('SELECT MAX(SUBSTRING(idpengguna, 4, 4)) AS nourut FROM pengguna')
+ 5 APPPATH\Controllers\Login.php(15): App\Models\ModelUser->generateId()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->registrasi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+WARNING - 2025-01-12 15:32:46 --> [DEPRECATED] password_hash(): Passing null to parameter #1 ($password) of type string is deprecated in APPPATH\Controllers\Login.php on line 26.
+ 1 APPPATH\Controllers\Login.php(26): password_hash(Object(SensitiveParameterValue), '2y')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->save()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+INFO - 2025-01-12 15:32:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-01-12 15:34:03 --> [DEPRECATED] password_hash(): Passing null to parameter #1 ($password) of type string is deprecated in APPPATH\Controllers\Login.php on line 26.
+ 1 APPPATH\Controllers\Login.php(26): password_hash(Object(SensitiveParameterValue), '2y')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->save()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+INFO - 2025-01-12 15:34:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:44:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:44:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:45:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:45:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:45:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:45:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:48:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:48:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:48:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:48:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:48:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:50:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-01-12 15:51:01 --> [DEPRECATED] password_hash(): Passing null to parameter #1 ($password) of type string is deprecated in APPPATH\Controllers\Login.php on line 27.
+ 1 APPPATH\Controllers\Login.php(27): password_hash(Object(SensitiveParameterValue), '2y')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->save()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+INFO - 2025-01-12 15:51:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:51:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:51:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:51:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:55:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:55:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:55:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:56:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:56:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:56:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:57:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:57:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:57:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:57:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:57:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:57:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:58:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:58:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-01-12 15:58:20 --> [DEPRECATED] password_hash(): Passing null to parameter #1 ($password) of type string is deprecated in APPPATH\Controllers\Login.php on line 27.
+ 1 APPPATH\Controllers\Login.php(27): password_hash(Object(SensitiveParameterValue), '2y')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->save()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+INFO - 2025-01-12 15:58:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:58:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:58:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 15:58:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 16:02:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 16:02:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 16:02:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 16:02:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 16:02:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 16:02:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-12 16:39:44 --> mysqli_sql_exception: Table 'dbta_kwuit.tabeluser' doesn't exist in D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT 1\nFROM `...', 0)
+#1 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 1\nFROM `...')
+#2 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 1\nFROM `...')
+#3 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT 1\nFROM `...', Array, false)
+#4 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Validation\StrictRules\Rules.php(232): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Validation\Validation.php(339): CodeIgniter\Validation\StrictRules\Rules->is_unique('USR0004', 'iduser', Array, NULL, 'id')
+#6 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Validation\Validation.php(204): CodeIgniter\Validation\Validation->processRules('id', 'id', 'USR0004', Array, Array, 'id')
+#7 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Controller.php(137): CodeIgniter\Validation\Validation->run()
+#8 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Controllers\User.php(27): CodeIgniter\Controller->validate(Array)
+#9 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(933): App\Controllers\User->save()
+#10 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#11 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#13 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\rewrite.php(44): require_once('D:\\ZaraAyunda\\S...')
+#16 {main}
+CRITICAL - 2025-01-12 16:39:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'dbta_kwuit.tabeluser' doesn't exist
+[Method: POST, Route: user/save]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = :iduser:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Validation\StrictRules\Rules.php(232): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\Validation\Validation.php(339): CodeIgniter\Validation\StrictRules\Rules->is_unique('USR0004', 'iduser', [...], null, 'id')
+ 4 SYSTEMPATH\Validation\Validation.php(204): CodeIgniter\Validation\Validation->processRules('id', 'id', 'USR0004', [...], [...], 'id')
+ 5 SYSTEMPATH\Controller.php(137): CodeIgniter\Validation\Validation->run()
+ 6 APPPATH\Controllers\User.php(27): CodeIgniter\Controller->validate([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->save()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-12 16:39:44 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'dbta_kwuit.tabeluser' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = \'USR0004\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = \'USR0004\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = :iduser:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Validation\StrictRules\Rules.php(232): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\Validation\Validation.php(339): CodeIgniter\Validation\StrictRules\Rules->is_unique('USR0004', 'iduser', [...], null, 'id')
+ 6 SYSTEMPATH\Validation\Validation.php(204): CodeIgniter\Validation\Validation->processRules('id', 'id', 'USR0004', [...], [...], 'id')
+ 7 SYSTEMPATH\Controller.php(137): CodeIgniter\Validation\Validation->run()
+ 8 APPPATH\Controllers\User.php(27): CodeIgniter\Controller->validate([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->save()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-12 16:39:44 --> [Caused by] mysqli_sql_exception: Table 'dbta_kwuit.tabeluser' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = \'USR0004\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = \'USR0004\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = \'USR0004\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = :iduser:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Validation\StrictRules\Rules.php(232): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\Validation\Validation.php(339): CodeIgniter\Validation\StrictRules\Rules->is_unique('USR0004', 'iduser', [...], null, 'id')
+ 7 SYSTEMPATH\Validation\Validation.php(204): CodeIgniter\Validation\Validation->processRules('id', 'id', 'USR0004', [...], [...], 'id')
+ 8 SYSTEMPATH\Controller.php(137): CodeIgniter\Validation\Validation->run()
+ 9 APPPATH\Controllers\User.php(27): CodeIgniter\Controller->validate([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->save()
+11 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+12 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-12 16:44:06 --> ErrorException: include(partials/modals.php): Failed to open stream: No such file or directory
+[Method: GET, Route: user/index]
+in APPPATH\Views\user\v_user.php on line 81.
+ 1 APPPATH\Views\user\v_user.php(81): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(partials/modals.php): Failed to open stream: No such file or directory', 'D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\app\\Views\\user\\v_user.php', 81)
+ 2 APPPATH\Views\user\v_user.php(81): include()
+ 3 SYSTEMPATH\View\View.php(234): include('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\app\\Views\\user\\v_user.php')
+ 4 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('user/v_user', [], true)
+ 6 APPPATH\Controllers\User.php(13): view('user/v_user', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+ERROR - 2025-01-12 16:54:48 --> mysqli_sql_exception: Table 'dbta_kwuit.tabeluser' doesn't exist in D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT 1\nFROM `...', 0)
+#1 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 1\nFROM `...')
+#2 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 1\nFROM `...')
+#3 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT 1\nFROM `...', Array, false)
+#4 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Validation\StrictRules\Rules.php(232): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Validation\Validation.php(339): CodeIgniter\Validation\StrictRules\Rules->is_unique('USR0004', 'iduser', Array, NULL, 'id')
+#6 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Validation\Validation.php(204): CodeIgniter\Validation\Validation->processRules('id', 'id', 'USR0004', Array, Array, 'id')
+#7 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Controller.php(137): CodeIgniter\Validation\Validation->run()
+#8 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Controllers\User.php(27): CodeIgniter\Controller->validate(Array)
+#9 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(933): App\Controllers\User->save()
+#10 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#11 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#13 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\rewrite.php(44): require_once('D:\\ZaraAyunda\\S...')
+#16 {main}
+CRITICAL - 2025-01-12 16:54:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'dbta_kwuit.tabeluser' doesn't exist
+[Method: POST, Route: user/save]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = :iduser:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Validation\StrictRules\Rules.php(232): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\Validation\Validation.php(339): CodeIgniter\Validation\StrictRules\Rules->is_unique('USR0004', 'iduser', [...], null, 'id')
+ 4 SYSTEMPATH\Validation\Validation.php(204): CodeIgniter\Validation\Validation->processRules('id', 'id', 'USR0004', [...], [...], 'id')
+ 5 SYSTEMPATH\Controller.php(137): CodeIgniter\Validation\Validation->run()
+ 6 APPPATH\Controllers\User.php(27): CodeIgniter\Controller->validate([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->save()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-12 16:54:48 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'dbta_kwuit.tabeluser' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = \'USR0004\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = \'USR0004\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = :iduser:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Validation\StrictRules\Rules.php(232): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\Validation\Validation.php(339): CodeIgniter\Validation\StrictRules\Rules->is_unique('USR0004', 'iduser', [...], null, 'id')
+ 6 SYSTEMPATH\Validation\Validation.php(204): CodeIgniter\Validation\Validation->processRules('id', 'id', 'USR0004', [...], [...], 'id')
+ 7 SYSTEMPATH\Controller.php(137): CodeIgniter\Validation\Validation->run()
+ 8 APPPATH\Controllers\User.php(27): CodeIgniter\Controller->validate([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->save()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-01-12 16:54:48 --> [Caused by] mysqli_sql_exception: Table 'dbta_kwuit.tabeluser' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = \'USR0004\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = \'USR0004\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = \'USR0004\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT 1
+FROM `tabeluser`
+WHERE `iduser` = :iduser:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Validation\StrictRules\Rules.php(232): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\Validation\Validation.php(339): CodeIgniter\Validation\StrictRules\Rules->is_unique('USR0004', 'iduser', [...], null, 'id')
+ 7 SYSTEMPATH\Validation\Validation.php(204): CodeIgniter\Validation\Validation->processRules('id', 'id', 'USR0004', [...], [...], 'id')
+ 8 SYSTEMPATH\Controller.php(137): CodeIgniter\Validation\Validation->run()
+ 9 APPPATH\Controllers\User.php(27): CodeIgniter\Controller->validate([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->save()
+11 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+12 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+INFO - 2025-01-12 16:56:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 16:56:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 16:58:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-12 16:58:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

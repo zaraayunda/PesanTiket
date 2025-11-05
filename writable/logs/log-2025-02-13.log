@@ -1,0 +1,196 @@
+INFO - 2025-02-13 06:10:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-02-13 06:10:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-02-13 20:02:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-02-13 20:02:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-02-13 20:02:16 --> mysqli_sql_exception: Unknown column 'SELECT' in 'field list' in D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `SELECT`...', 0)
+#1 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `SELECT`...')
+#2 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `SELECT`...')
+#3 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `SELECT`...', Array, false)
+#4 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Models\ModelTiket.php(66): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Controllers\Laporan.php(17): App\Models\ModelTiket->getlaporan1()
+#6 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(933): App\Controllers\Laporan->laporanpesanan()
+#7 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+#8 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\rewrite.php(44): require_once('D:\\ZaraAyunda\\S...')
+#13 {main}
+CRITICAL - 2025-02-13 20:02:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'SELECT' in 'field list'
+[Method: GET, Route: laporan/laporanpesanan]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `SELECT` `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`', [], false)
+ 2 APPPATH\Models\ModelTiket.php(66): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Laporan.php(17): App\Models\ModelTiket->getlaporan1()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->laporanpesanan()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-02-13 20:02:16 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'SELECT' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `SELECT` `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `SELECT` `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `SELECT` `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`', [], false)
+ 4 APPPATH\Models\ModelTiket.php(66): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Laporan.php(17): App\Models\ModelTiket->getlaporan1()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->laporanpesanan()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-02-13 20:02:16 --> [Caused by] mysqli_sql_exception: Unknown column 'SELECT' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `SELECT` `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `SELECT` `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `SELECT` `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `SELECT` `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`', [], false)
+ 5 APPPATH\Models\ModelTiket.php(66): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Laporan.php(17): App\Models\ModelTiket->getlaporan1()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->laporanpesanan()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+ERROR - 2025-02-13 20:05:11 --> mysqli_sql_exception: Unknown column 'hargatiket FROM' in 'field list' in D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `idtiket...', 0)
+#1 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `idtiket...')
+#2 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `idtiket...')
+#3 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `idtiket...', Array, false)
+#4 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Models\ModelTiket.php(66): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\app\Controllers\Laporan.php(17): App\Models\ModelTiket->getlaporan1()
+#6 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(933): App\Controllers\Laporan->laporanpesanan()
+#7 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+#8 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\ZaraAyunda\SEMESTER5\KwuIT\TugasAkhir\program\PesanTiket\system\rewrite.php(44): require_once('D:\\ZaraAyunda\\S...')
+#13 {main}
+CRITICAL - 2025-02-13 20:05:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'hargatiket FROM' in 'field list'
+[Method: GET, Route: laporan/laporanpesanan]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`', [], false)
+ 2 APPPATH\Models\ModelTiket.php(66): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Laporan.php(17): App\Models\ModelTiket->getlaporan1()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->laporanpesanan()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-02-13 20:05:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'hargatiket FROM' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`', [], false)
+ 4 APPPATH\Models\ModelTiket.php(66): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Laporan.php(17): App\Models\ModelTiket->getlaporan1()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->laporanpesanan()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-02-13 20:05:11 --> [Caused by] mysqli_sql_exception: Unknown column 'hargatiket FROM' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT `idtiket`, `tanggaltiket`, `username`, `nohp`, `tanggal`, `keberangkatan`, `tujuan`, `jamberangkat`, `hargatiket FROM` `tiket`
+FROM `tiket`
+LEFT JOIN `pengguna` ON `tiketidpengguna` = `idpengguna`
+LEFT JOIN `jadwal` ON `tiketidjadwal` = `idjadwal`', [], false)
+ 5 APPPATH\Models\ModelTiket.php(66): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Laporan.php(17): App\Models\ModelTiket->getlaporan1()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->laporanpesanan()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-02-13 20:05:37 --> ErrorException: Undefined array key "namapengguna"
+[Method: GET, Route: laporan/laporanpesanan]
+in APPPATH\Views\laporan\laporanpesanan.php on line 90.
+ 1 APPPATH\Views\laporan\laporanpesanan.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "namapengguna"', 'D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\app\\Views\\laporan\\laporanpesanan.php', 90)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\app\\Views\\laporan\\laporanpesanan.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('laporan/laporanpesanan', [], true)
+ 5 APPPATH\Controllers\Laporan.php(18): view('laporan/laporanpesanan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->laporanpesanan()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
+CRITICAL - 2025-02-13 20:35:11 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "kas/v_laporankeluarperiode.php"
+[Method: POST, Route: laporan/cetaklappesanan]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('kas/v_laporankeluarperiode.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('kas/v_laporankeluarperiode', [], true)
+ 3 APPPATH\Controllers\Laporan.php(37): view('kas/v_laporankeluarperiode', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->cetaklappesanan()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\ZaraAyunda\\SEMESTER5\\KwuIT\\TugasAkhir\\program\\PesanTiket\\public\\index.php')
